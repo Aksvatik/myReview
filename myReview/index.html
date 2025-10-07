@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/fav-icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <title>myReview</title>
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__text">Отзывы о фильмах</h1>
+    </header>
+    <main class="main">
+        <article class="film">
+            <h2 class="film__header">Брат (1997)</h2>
+            <p class="description">
+                «Брат» — российская криминальная драма режиссёра и автора сценария Алексея Балабанова. Первая часть дилогии (вторая — «Брат 2») о герое 1990-х годов Даниле Багрове, роль которого сыграл Сергей Бодров-младший. В фильме также снялись Виктор Сухоруков, Светлана Письмиченко, Юрий Кузнецов и другие. Сюжет фильма о том, как демобилизованный из армии Данила Багров возвращается в родной город. Скучная, однообразная жизнь провинции не может устроить крепкого парня, и он решает поехать в Санкт-Петербург, тем более, что там, по слухам, уже давно процветает его старший брат Виктор.
+            </p>
+        </article>
+        <article class="film">
+            <h2 class="film__header">Жмурки (2005)</h2>
+            <p class="film__description">
+                «Жмурки» — российский комедийный криминальный боевик, вышедший в 2005 году. Девятый полнометражный фильм режиссёра Алексея Балабанова. Главные роли исполнили Алексей Панин, Дмитрий Дюжев и Никита Михалков. Слоган фильма: «Для тех, кто выжил в 90-е».
+            </p>
+        </article>
+        <article class="film">
+            <h2 class="film__header">Все умрут, а я останусь (2008)</h2>
+            <p class="film__description">
+                «Все умрут, а я останусь» — российский драматический фильм, режиссёрский дебют Валерии Гай Германики в игровом кино, снятый по сценарию Александра Родионова и Юрия Клавдиева. В главных ролях снялись Полина Филоненко, Агния Кузнецова и Ольга Шувалова. Сюжет фильма рассказывает о трёх подругах-девятиклассницах, учащихся в обычной московской школе. Они узнают, что в ближайший субботний вечер состоится школьная дискотека. Девушки начинают готовиться к «самому важному», по их мнению, моменту в их жизни.
+            </p>
+        </article>
+        <article class="faq">
+            <h3 class="faq__header">Как оставить отзыв?</h3>
+            <ol  class="faq__list">
+                <li>Заполните форму ниже</li>
+                <li>Укажите свою оценку фильмам</li>
+                <li>Оставьте развернутый отзыв</li>
+                <li>Нажмите кнопку "Отправить"</li>
+            </ol>
+        </article>
+        <form action="#" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Укажите контактную информацию</legend>
+                <label for="user-first-name">Имя</label>
+                <input type="text" name="user-first-name" id="user-first-name" class="user-first-name" autocomplete="name" required>
+                <label for="user-last-name">Фамилия</label>
+                <input type="text" name="user-last-name" id="user-last-name" class="user-last-name" autocomplete="family-name" required>
+                <label for="user-email">Email</label>
+                <input type="email" name="user-email" id="user-email" class="user-email" autocomplete="email" required>
+            </fieldset>
+            <fieldset>
+                <legend>Дайте оценку фильмам</legend>
+                <fieldset>
+                    <legend>Брат (1997)</legend>
+                    <label for="rating-brother1997">Поставьте оценку фильму Брат 1997 года</label>
+                    <select name="rating-brother1997" id="rating-brother1997">
+                        <option selected disabled value="#">Выберите оценку</option>
+                        <option value="one">1</option>
+                        <option value="two">2</option>
+                        <option value="three">3</option>
+                        <option value="four">4</option>
+                        <option value="five">5</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Жмурки (2005)</legend>
+                    <label for="rating-zhmurki2005">Поставьте оценку фильму Жмурки 2005 года</label>
+                    <select name="rating-zhmurki2005" id="rating-zhmurki2005">
+                        <option selected disabled value="#">Выберите оценку</option>
+                        <option value="one">1</option>
+                        <option value="two">2</option>
+                        <option value="three">3</option>
+                        <option value="four">4</option>
+                        <option value="five">5</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Все умрут, а я останусь (2008)</legend>
+                    <label for="rating-everyone-will-die2008">Поставьте оценку фильму Жмурки 2005 года</label>
+                    <select name="rating-everyone-will-die2008" id="rating-everyone-will-die2008">
+                        <option selected disabled value="#">Выберите оценку</option>
+                        <option value="one">1</option>
+                        <option value="two">2</option>
+                        <option value="three">3</option>
+                        <option value="four">4</option>
+                        <option value="five">5</option>
+                    </select>
+                </fieldset>
+            </fieldset>
+            <button type="submit">Отправить</button>
+        </form>
+    </main>
+</body>
+</html>
