@@ -45,6 +45,9 @@
         li{
             line-height: 1.5;
             font-style: italic;
+            a{
+                color: #A5A5A5;
+            }
             &:first-child:before{
                 content: "1. ";
             }
@@ -56,6 +59,10 @@
             }
             &:last-child::before{
                 content: "4. ";
+            }
+            &:hover{
+                text-decoration: underline;
+                display: inline-block;
             }
         }
     }
@@ -73,6 +80,7 @@
                 margin-bottom: 10px;
             }
             &__input{
+                color: #fafafa;
                 margin-bottom: 15px;
                 &::placeholder{
                     color: #A5A5A5;
@@ -118,6 +126,7 @@
                     width: 100%;
                 }  
                 &__review{
+                    color: #fafafa;
                     margin-bottom: 25px;
                     resize: none;
                     display: block;
@@ -137,6 +146,7 @@
             }
         }
         .button{
+            cursor: pointer;
             display: block;
             width: 40%;
             margin: 0 auto;
@@ -146,6 +156,45 @@
             background: #FD4648;
             text-transform: uppercase;
             color: #FAFAFA;
+            &:hover{
+                background: #da3a3d;
+                transition: 200ms;
+            }
+            &:active{
+                background: #b32f31;
+            }
+        }
+    }
+}
+.scroll-up{
+    display: block;
+    width: 50px;
+    height: 50px;
+    background: #444444;
+    box-shadow: 5px 5px 0px #111;
+    border-radius: 10px;
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    cursor: pointer;
+    z-index: 10;
+    &__arrow{
+        position: fixed;
+        bottom: 2.4rem;
+        right: 2.55rem;
+        z-index: 11;
+        display: block;
+        width: 2vh;
+        height: 2vh;
+        border: 3px solid #fafafa;
+        border-bottom: none;
+        border-right: none;
+        transform: rotate(45deg);
+    }
+    &:hover{
+        .scroll-up__arrow{
+            transition: 300ms;
+            bottom: 2.8rem;
         }
     }
 }

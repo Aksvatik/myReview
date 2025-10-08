@@ -1,7 +1,8 @@
-*{
-    padding: 0;
-    margin: 0;
-    border: 0;
+*{padding: 0; margin: 0; border: 0;}
+.visually-hidden{position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;}
+ul, ol{list-style-type: none;}
+html{
+    scroll-behavior: smooth;
 }
 body{
     padding: 20px;
@@ -10,19 +11,12 @@ body{
     background: #202124;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
 }
-.visually-hidden{
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-    border: 0;
+*:focus{
+    outline: none;
+    box-shadow: 5px 5px 5px #393939;
 }
-ul, ol{
-    list-style-type: none;
+a{
+    text-decoration: none;
 }
 .block-theme-dark{
     background-color: #333333;

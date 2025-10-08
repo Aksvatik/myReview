@@ -37,15 +37,15 @@
         <article class="faq block-theme-dark">
             <h3 class="faq__header ">Как оставить отзыв?</h3>
             <ol  class="faq__list">
-                <li>Заполните форму ниже</li>
-                <li>Укажите свою оценку фильмам</li>
-                <li>Оставьте развернутый отзыв</li>
-                <li>Нажмите кнопку "Отправить"</li>
+                <li><a href="#fieldset-info">Заполните форму ниже</a></li>
+                <li><a href="#fieldset-rating">Укажите свою оценку фильмам</a></li>
+                <li><a href="#fieldset-rating">Оставьте развернутый отзыв</a></li>
+                <li><a href="#button">Нажмите кнопку "Отправить"</a></li>
             </ol>
         </article>
         <form class="form block-theme-dark" action="#" method="post" enctype="multipart/form-data">
             <div class="wrapper">
-                <fieldset class="fieldset-info">    
+                <fieldset id="fieldset-info" class="fieldset-info">    
                     <legend class="fieldset-info__header header-fieldset-dark-theme">Укажите контактную информацию</legend>    
                     <label class="visually-hidden" for="user-first-name">Имя</label>
                     <input type="text" name="user-first-name" id="user-first-name" class="fieldset-info__input user-name-input input-dark-theme" autocomplete="name" placeholder="Имя" required>    
@@ -55,7 +55,7 @@
                     <input type="email" name="user-email" id="user-email" class="fieldset-info__input email-input input-dark-theme" autocomplete="email" placeholder="Email" required>
                 </fieldset>
                 <hr class="line-star">
-                <fieldset class="fieldset-rating">
+                <fieldset id="fieldset-rating" class="fieldset-rating">
                     <legend class="fieldset-rating__header header-fieldset-dark-theme">Дайте оценку фильмам</legend>
                     <fieldset class="fieldset-film">
                         <legend class="fieldset-film__header">Брат (1997)</legend>
@@ -100,9 +100,12 @@
                         <textarea class="fieldset-film__review input-dark-theme" name="review-brother1997" id="review-everyone-will-die2008" placeholder="Ваш отзыв"></textarea>
                     </fieldset>
                 </fieldset>
-                <button class="button" type="submit">Отправить</button>
+                <button class="button" id="button" type="submit">Отправить</button>
             </div>
         </form>
+        <a href="#" class="scroll-up">
+            <span class="scroll-up__arrow"></span>
+        </a>
     </main>
 </body>
 </html>
